@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>章鱼直播体育在线直播_高清体育赛事直播平台_章鱼直播在线体育观看</title>
+<meta name="description" content="章鱼直播体育在线直播专注高清体育赛事在线观看，覆盖足球、篮球、网球、电竞等热门项目，提供稳定流畅的直播体验与专业赛事资讯解读。">
+<meta name="keywords" content="章鱼直播体育在线直播,体育赛事直播,在线观看">
+<meta name="author" content="章鱼直播体育">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#0f6f8f;
+    --brand-2:#12a3c0;
+    --brand-deep:#09485c;
+    --accent:#f2a33c;
+    --ink:#122a35;
+    --ink-soft:#3f5a66;
+    --line:#dbe6ea;
+    --bg:#f4f9fb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(9,72,92,.10);
+    --shadow-sm:0 4px 14px rgba(9,72,92,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--brand-2)}
+  ul{list-style:none}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.25rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;
+    padding:.7rem 1.4rem;border-radius:999px;font-size:.95rem;font-weight:600;
+    transition:background .25s,transform .2s,box-shadow .25s;
+  }
+  .btn:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+  .btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+  .btn.ghost:hover{background:var(--brand);color:#fff}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:66px;gap:1rem}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.5px}
+  .logo:hover{color:var(--brand-deep)}
+  .logo .dot{
+    width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+    box-shadow:var(--shadow-sm);
+  }
+  nav.main ul{display:flex;gap:1.5rem}
+  nav.main a{color:var(--ink-soft);font-size:.94rem;font-weight:500;padding:.3rem 0;position:relative;transition:color .2s}
+  nav.main a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--brand-2);transition:width .25s}
+  nav.main a:hover,nav.main a:focus-visible{color:var(--brand)}
+  nav.main a:hover::after{width:100%}
+  .nav-tools{display:flex;align-items:center;gap:.7rem}
+  .search-box{position:relative}
+  .search-box input{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.5rem .9rem .5rem 2.1rem;font-size:.86rem;width:180px;
+    transition:border-color .2s,box-shadow .2s;color:var(--ink);
+  }
+  .search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(18,163,192,.15)}
+  .search-box::before{
+    content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);
+    color:var(--brand);font-size:1rem;pointer-events:none;
+  }
+  .burger{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    width:42px;height:42px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--brand-deep);transition:transform .25s,opacity .25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(120deg,#09485c 0%,#0f6f8f 55%,#12a3c0 100%);
+    color:#fff;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(circle at 85% 20%,rgba(255,255,255,.16),transparent 42%),
+      radial-gradient(circle at 12% 90%,rgba(242,163,60,.22),transparent 45%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+    padding:4rem 0 4.5rem;
+  }
+  .hero h1{font-size:2.15rem;line-height:1.35;font-weight:800;letter-spacing:.5px;margin-bottom:1rem}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p{color:rgba(255,255,255,.88);font-size:1rem;max-width:34rem;margin-bottom:1.6rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+  .hero-actions .btn{background:var(--accent);color:#3a2400}
+  .hero-actions .btn:hover{background:#ffb95a;color:#3a2400}
+  .hero-actions .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+  .hero-actions .btn.ghost:hover{background:rgba(255,255,255,.15);color:#fff}
+  .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .stat-card{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+    border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(6px);
+  }
+  .stat-card strong{display:block;font-size:1.6rem;font-weight:800;color:var(--accent)}
+  .stat-card span{font-size:.85rem;color:rgba(255,255,255,.85)}
+
+  /* ---------- section base ---------- */
+  section.block{padding:3.6rem 0}
+  .sec-head{max-width:720px;margin-bottom:2rem}
+  .kicker{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+    color:var(--brand);background:rgba(18,163,192,.12);
+    padding:.25rem .8rem;border-radius:999px;margin-bottom:.8rem;
+  }
+  .sec-head h2{font-size:1.75rem;line-height:1.4;font-weight:800;color:var(--brand-deep)}
+  .sec-head p{color:var(--ink-soft);margin-top:.6rem}
+
+  /* ---------- grid cards ---------- */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow-sm);
+    transition:transform .28s,box-shadow .28s,border-color .28s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(18,163,192,.45)}
+  .card .thumb{aspect-ratio:16/9;overflow:hidden;background:#dfeef2}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .card:hover .thumb img{transform:scale(1.06)}
+  .card .body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+  .tag{
+    align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:1px;
+    color:var(--brand-deep);background:rgba(242,163,60,.18);
+    padding:.18rem .65rem;border-radius:999px;margin-bottom:.6rem;
+  }
+  .card h3{font-size:1.02rem;font-weight:700;color:var(--brand-deep);margin-bottom:.45rem;line-height:1.5}
+  .card p{font-size:.9rem;color:var(--ink-soft);flex:1}
+  .card .meta{
+    margin-top:1rem;padding-top:.8rem;border-top:1px dashed var(--line);
+    display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--ink-soft);
+  }
+  .like-btn{
+    background:none;border:none;cursor:pointer;font-size:.85rem;color:var(--ink-soft);
+    display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .5rem;border-radius:999px;
+    transition:color .2s,background .2s;
+  }
+  .like-btn:hover{background:rgba(18,163,192,.1);color:var(--brand)}
+  .like-btn.liked{color:#e2557b;font-weight:700}
+
+  /* ---------- filter bar ---------- */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.45rem 1.05rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;
+    transition:all .2s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+  .chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .no-result{display:none;color:var(--ink-soft);font-size:.9rem;padding:1rem 0}
+  .no-result.show{display:block}
+
+  /* ---------- feature list ---------- */
+  .features{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+  .feature{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem 1.3rem;transition:box-shadow .25s,border-color .25s;
+  }
+  .feature:hover{box-shadow:var(--shadow);border-color:rgba(18,163,192,.4)}
+  .feature .ico{
+    width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+    background:linear-gradient(135deg,rgba(15,111,143,.14),rgba(18,163,192,.22));
+    color:var(--brand-deep);font-size:1.2rem;font-weight:800;margin-bottom:.9rem;
+  }
+  .feature h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.4rem}
+  .feature p{font-size:.875rem;color:var(--ink-soft)}
+
+  /* ---------- article / news ---------- */
+  .news-list{display:flex;flex-direction:column;gap:1rem}
+  .news-item{
+    display:grid;grid-template-columns:88px 1fr auto;gap:1.1rem;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1rem 1.2rem;transition:border-color .25s,box-shadow .25s,transform .25s;
+  }
+  .news-item:hover{border-color:rgba(18,163,192,.45);box-shadow:var(--shadow-sm);transform:translateX(4px)}
+  .news-date{
+    text-align:center;background:rgba(18,163,192,.08);border-radius:12px;padding:.5rem .3rem;
+    color:var(--brand-deep);
+  }
+  .news-date strong{display:block;font-size:1.15rem;font-weight:800;line-height:1.2}
+  .news-date span{font-size:.72rem;color:var(--ink-soft)}
+  .news-item h3{font-size:.98rem;color:var(--brand-deep);margin-bottom:.2rem}
+  .news-item p{font-size:.86rem;color:var(--ink-soft)}
+  .copy-link{
+    background:none;border:1px solid var(--line);border-radius:999px;cursor:pointer;
+    font-size:.78rem;color:var(--ink-soft);padding:.35rem .8rem;font-family:inherit;
+    transition:all .2s;white-space:nowrap;
+  }
+  .copy-link:hover{border-color:var(--brand-2);color:var(--brand)}
+  .copy-link.copied{background:var(--brand);border-color:var(--brand);color:#fff}
+
+  /* ---------- FAQ ---------- */
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+    padding:1.05rem 1.25rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    transition:background .2s;
+  }
+  .faq-q:hover{background:rgba(18,163,192,.06)}
+  .faq-q .arr{transition:transform .3s;color:var(--brand-2);font-size:1rem}
+  .faq-item.open .faq-q .arr{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-soft);font-size:.92rem}
+  .faq-a div{padding:0 1.25rem 1.15rem}
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+  .about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .about-text h2{font-size:1.7rem;font-weight:800;color:var(--brand-deep);margin-bottom:1rem}
+  .about-text p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.95rem}
+  .about-facts{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+  .about-facts span{
+    background:rgba(18,163,192,.1);color:var(--brand-deep);font-size:.82rem;font-weight:600;
+    border-radius:999px;padding:.35rem .9rem;
+  }
+
+  /* ---------- subscribe ---------- */
+  .subscribe{
+    background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,var(--brand-2));
+    border-radius:22px;color:#fff;padding:2.6rem 2rem;text-align:center;
+    box-shadow:var(--shadow);
+  }
+  .subscribe h2{font-size:1.6rem;font-weight:800;margin-bottom:.6rem}
+  .subscribe p{color:rgba(255,255,255,.86);max-width:34rem;margin:0 auto 1.4rem;font-size:.94rem}
+  .sub-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+  .sub-form input{
+    border:none;border-radius:999px;padding:.75rem 1.2rem;font-size:.9rem;min-width:260px;
+    color:var(--ink);font-family:inherit;
+  }
+  .sub-form input:focus{outline:3px solid var(--accent);outline-offset:2px}
+  .sub-form button{background:var(--accent);color:#3a2400;border:none;border-radius:999px;
+    padding:.75rem 1.6rem;font-weight:700;cursor:pointer;font-family:inherit;font-size:.9rem;
+    transition:background .2s,transform .2s;}
+  .sub-form button:hover{background:#ffb95a;transform:translateY(-2px)}
+  .sub-msg{font-size:.85rem;margin-top:.9rem;min-height:1.2em;color:var(--accent);font-weight:600}
+
+  /* ---------- footer ---------- */
+  footer.site{background:#0a2a36;color:rgba(255,255,255,.78);padding:3rem 0 1.6rem;margin-top:2rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+  .foot-grid h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;font-weight:700}
+  .foot-grid p,.foot-grid li{font-size:.85rem;line-height:2}
+  .foot-grid a{color:rgba(255,255,255,.75)}
+  .foot-grid a:hover{color:var(--accent)}
+  .foot-brand .logo{color:#fff;margin-bottom:.7rem}
+  .foot-brand p{max-width:22rem}
+  .copyright{
+    border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+    font-size:.8rem;color:rgba(255,255,255,.6);
+  }
+
+  /* ---------- toast / backtop ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+    background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.86rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+    transition:opacity .3s,transform .3s;z-index:200;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  #backtop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .3s;z-index:120;
+  }
+  #backtop.show{opacity:1;visibility:visible}
+  #backtop:hover{background:var(--brand-2)}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0}
+    .hero-stats{grid-template-columns:repeat(4,1fr)}
+    .features{grid-template-columns:repeat(2,1fr)}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    nav.main{
+      position:absolute;top:66px;left:0;right:0;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow-sm);
+      max-height:0;overflow:hidden;transition:max-height .35s ease;
+    }
+    nav.main.open{max-height:420px}
+    nav.main ul{flex-direction:column;gap:0;padding:.5rem 1.25rem 1rem}
+    nav.main li{border-bottom:1px solid var(--line)}
+    nav.main li:last-child{border-bottom:none}
+    nav.main a{display:block;padding:.85rem 0;font-size:.95rem}
+    .burger{display:flex}
+    .search-box input{width:130px}
+    .hero h1{font-size:1.65rem}
+    .hero-stats{grid-template-columns:1fr 1fr}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .features{grid-template-columns:1fr}
+    .about-grid{grid-template-columns:1fr}
+    .news-item{grid-template-columns:70px 1fr;row-gap:.6rem}
+    .news-item .copy-link{grid-column:2;justify-self:start}
+    .sec-head h2{font-size:1.4rem}
+    section.block{padding:2.6rem 0}
+    .foot-grid{grid-template-columns:1fr}
+    .nav-tools .btn{display:none}
+  }
+  @media (max-width:480px){
+    .search-box{display:none}
+    .hero h1{font-size:1.45rem}
+    .sub-form input{min-width:100%}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="章鱼直播体育在线直播首页">
+      <span class="dot" aria-hidden="true">章</span>章鱼直播体育
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#live">热门直播</a></li>
+        <li><a href="#schedule">赛程速览</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#feature">平台特色</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索赛事" aria-label="搜索赛事">
+      </div>
+      <a class="btn" href="#live">立即观看</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>章鱼直播体育在线直播<br><em>高清赛事随时看，热爱不错过</em></h1>
+        <p>章鱼直播体育在线直播汇聚足球、篮球、网球、羽毛球、电竞等热门赛事的在线观看入口，多线路稳定播放，配合专业赛事解读与实时赛况速递，让每一次守候都值得。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#live">进入直播专区</a>
+          <a class="btn ghost" href="#schedule">查看今日赛程</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="平台数据概览">
+        <div class="stat-card"><strong>40+</strong><span>覆盖赛事项目</span></div>
+        <div class="stat-card"><strong>1200+</strong><span>年度直播场次</span></div>
+        <div class="stat-card"><strong>8 路</strong><span>备用播放线路</span></div>
+        <div class="stat-card"><strong>6 年</strong><span>体育内容积累</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE -->
+  <section class="block" id="live">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">热门直播</span>
+        <h2>章鱼直播体育在线直播：正在进行的精彩对决</h2>
+        <p>从职业联赛到国际杯赛，章鱼直播体育在线直播为体育爱好者梳理当日最受关注的场次，点击标签可快速筛选你关心的项目。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="赛事标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="足球">足球</button>
+        <button class="chip" data-filter="篮球">篮球</button>
+        <button class="chip" data-filter="网球">网球</button>
+        <button class="chip" data-filter="电竞">电竞</button>
+      </div>
+      <div class="grid-3" id="liveGrid">
+        <article class="card" data-cat="足球" data-title="城市足球联赛焦点战">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=70" alt="章鱼直播体育在线直播足球联赛焦点战画面" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">足球</span>
+            <h3>城市足球联赛焦点战：攻守节奏全面解析</h3>
+            <p>双方近期状态接近，中场控制权成为胜负关键。章鱼直播体育在线直播提供多角度镜头与赛后数据回看。</p>
+            <div class="meta">
+              <button class="like-btn" type="button" data-count="286">♡ <span>286</span> 点赞</button>
+              <span>今晚 19:30</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="篮球" data-title="职业篮球常规赛对决">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=70" alt="章鱼直播体育在线直播职业篮球常规赛现场" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">篮球</span>
+            <h3>职业篮球常规赛：外线投射与防守轮转看点</h3>
+            <p>两队都擅长快速转换，第四节的关键球处理值得关注。直播中同步提供实时技术统计。</p>
+            <div class="meta">
+              <button class="like-btn" type="button" data-count="412">♡ <span>412</span> 点赞</button>
+              <span>今晚 20:00</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="网球" data-title="网球巡回赛半决赛">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=800&q=70" alt="章鱼直播体育在线直播网球巡回赛半决赛场地" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">网球</span>
+            <h3>网球巡回赛半决赛：底线相持与网前突击</h3>
+            <p>两位选手此前交手互有胜负，本场发球局稳定性将直接影响走势，章鱼直播体育在线直播全程跟进。</p>
+            <div class="meta">
+              <button class="like-btn" type="button" data-count="178">♡ <span>178</span> 点赞</button>
+              <span>明日 15:00</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="电竞" data-title="电竞联赛春季赛">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="章鱼直播体育在线直播电竞联赛春季赛解说画面" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">电竞</span>
+            <h3>电竞联赛春季赛：战术博弈与团战运营</h3>
+            <p>从对线期到后期运营，章鱼直播体育在线直播提供专业解说视角，帮助观众读懂每一步决策。</p>
+            <div class="meta">
+              <button class="like-btn" type="button" data-count="523">♡ <span>523</span> 点赞</button>
+              <span>今日 18:00</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="足球" data-title="国际足球邀请赛">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=70" alt="章鱼直播体育在线直播国际足球邀请赛看台氛围" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">足球</span>
+            <h3>国际足球邀请赛：新阵容磨合的重要一课</h3>
+            <p>多支队伍借此检验年轻球员，章鱼直播体育在线直播同步整理赛前情报与首发预测。</p>
+            <div class="meta">
+              <button class="like-btn" type="button" data-count="341">♡ <span>341</span> 点赞</button>
+              <span>周六 21:00</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="篮球" data-title="三人篮球挑战赛">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=70" alt="章鱼直播体育在线直播三人篮球挑战赛对抗瞬间" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">篮球</span>
+            <h3>三人篮球挑战赛：短节奏下的高强度对抗</h3>
+            <p>三人篮球节奏紧凑，章鱼直播体育在线直播的多机位回放帮助观众看清每次攻防转换。</p>
+            <div class="meta">
+              <button class="like-btn" type="button" data-count="265">♡ <span>265</span> 点赞</button>
+              <span>周日 14:30</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的赛事，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="block" id="schedule" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">赛程速览</span>
+        <h2>今日与近期赛程一览，章鱼直播体育在线直播帮你提前安排</h2>
+        <p>章鱼直播体育在线直播按时间顺序整理重点场次，方便体育爱好者提前规划观看时间，不错过任何一场心动对决。</p>
+      </div>
+      <div class="news-list">
+        <div class="news-item">
+          <div class="news-date"><strong>12</strong><span>12月03日</span></div>
+          <div>
+            <h3>职业篮球常规赛 · 主队 vs 客队</h3>
+            <p>章鱼直播体育在线直播 20:00 开播，赛前 30 分钟提供阵容分析与热身花絮。</p>
+          </div>
+          <button class="copy-link" type="button" data-share="章鱼直播体育在线直播：职业篮球常规赛 20:00 开始">复制直播间</button>
+        </div>
+        <div class="news-item">
+          <div class="news-date"><strong>12</strong><span>12月03日</span></div>
+          <div>
+            <h3>城市足球联赛 · 焦点之战</h3>
+            <p>19:30 准时开播，章鱼直播体育在线直播多线路切换，适配不同网络环境。</p>
+          </div>
+          <button class="copy-link" type="button" data-share="章鱼直播体育在线直播：城市足球联赛焦点战 19:30 开播">复制直播间</button>
+        </div>
+        <div class="news-item">
+          <div class="news-date"><strong>13</strong><span>12月04日</span></div>
+          <div>
+            <h3>网球巡回赛半决赛</h3>
+            <p>15:00 开播，章鱼直播体育在线直播提供完整技术统计与赛后复盘内容。</p>
+          </div>
+          <button class="copy-link" type="button" data-share="章鱼直播体育在线直播：网球巡回赛半决赛 15:00 开播">复制直播间</button>
+        </div>
+        <div class="news-item">
+          <div class="news-date"><strong>14</strong><span>12月05日</span></div>
+          <div>
+            <h3>电竞联赛春季赛 · 淘汰赛阶段</h3>
+            <p>18:00 开播，章鱼直播体育在线直播带来专业解说与实时战况速递。</p>
+          </div>
+          <button class="copy-link" type="button" data-share="章鱼直播体育在线直播：电竞联赛春季赛 18:00 开播">复制直播间</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE -->
+  <section class="block" id="feature">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">平台特色</span>
+        <h2>为什么选择章鱼直播体育在线直播</h2>
+        <p>围绕观看体验、内容深度与互动感受，章鱼直播体育在线直播持续打磨每一个细节，让在线观看体育赛事更从容。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>高清稳定播放</h3>
+          <p>章鱼直播体育在线直播采用多线路冗余与自适应码率，弱网环境下也能保持画面连贯。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>多项目全覆盖</h3>
+          <p>足球、篮球、网球、羽毛球、电竞等热门项目持续更新，满足不同体育爱好者的观看偏好。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>专业赛事解读</h3>
+          <p>赛前情报、赛中观察与赛后复盘层层递进，让章鱼直播体育在线直播不止于观看。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✧</div>
+          <h3>轻量互动体验</h3>
+          <p>点赞、收藏、分享与赛程提醒等轻量功能，帮助观众在章鱼直播体育在线直播留下观看足迹。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="block" id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">赛事资讯</span>
+        <h2>章鱼直播体育在线直播赛事观察与动态速递</h2>
+        <p>从战术变化到球员状态，章鱼直播体育在线直播用简明的文字记录每一个值得回味的瞬间。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="章鱼直播体育在线直播运动员赛场冲刺瞬间" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">深度观察</span>
+            <h3>从数据看变化：章鱼直播体育在线直播年度赛事观察</h3>
+            <p>过去一年，在线观看体育赛事的用户更关注临场感与信息密度。章鱼直播体育在线直播在直播画面之外，补充了即时数据与关键回合回放，让观众能够在短时间内理解比赛走势。这种「观看 + 解读」的组合方式，正在成为体育在线直播的新习惯。</p>
+            <div class="meta">
+              <button class="like-btn" type="button" data-count="198">♡ <span>198</span> 点赞</button>
+              <span>12月02日</span>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=70" alt="章鱼直播体育在线直播运动员比赛中的专注神情" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">赛前前瞻</span>
+            <h3>焦点对决前瞻：章鱼直播体育在线直播梳理关键看点</h3>
+            <p>本场对决的胜负手集中在中场控制与转换效率。章鱼直播体育在线直播整理了双方近期五场的攻防数据，发现两队在控球率接近时表现更为稳定。对于希望深入理解比赛的观众来说，赛前的前瞻内容能显著提升观看体验。</p>
+            <div class="meta">
+              <button class="like-btn" type="button" data-count="233">♡ <span>233</span> 点赞</button>
+              <span>12月01日</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="block" id="about">
+    <div class="wrap about-grid">
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=900&q=70" alt="章鱼直播体育在线直播团队赛事内容制作现场" loading="lazy">
+      </div>
+      <div class="about-text">
+        <span class="kicker">关于我们</span>
+        <h2>章鱼直播体育在线直播，为热爱而做的体育内容平台</h2>
+        <p>章鱼直播体育在线直播是一支专注于体育赛事在线观看与内容解读的团队。我们相信，一场好比赛不仅需要清晰的画面，也需要恰到好处的信息陪伴。因此，平台在直播之外，持续投入赛程整理、赛前前瞻与赛后复盘，让每一次观看都更有收获。</p>
+        <p>多年来，章鱼直播体育在线直播围绕足球、篮球、网球、电竞等热门项目建立内容体系，通过稳定的技术架构与细致的运营服务，为体育爱好者提供可靠的在线观看选择。我们坚持内容真实、表达克制，把注意力放在赛事本身。</p>
+        <div class="about-facts">
+          <span>高清多线路</span>
+          <span>每日赛程更新</span>
+          <span>专业赛事解读</span>
+          <span>稳定播放体验</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于章鱼直播体育在线直播的常见疑问</h2>
+        <p>整理观众最常遇到的问题，帮助大家更快熟悉章鱼直播体育在线直播的使用方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">章鱼直播体育在线直播需要安装客户端吗？<span class="arr" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>不需要。章鱼直播体育在线直播以网页形式提供服务，打开浏览器即可访问，适配电脑与移动设备。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">直播画面卡顿怎么办？<span class="arr" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>章鱼直播体育在线直播提供多条播放线路，如遇卡顿可切换到其他线路，并检查本地网络状况。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">章鱼直播体育在线直播覆盖哪些项目？<span class="arr" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>目前覆盖足球、篮球、网球、羽毛球、电竞等热门项目，并在持续扩展新的赛事类型。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何收到开赛提醒？<span class="arr" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>订阅章鱼直播体育在线直播的赛程更新，即可在重要场次开始前收到提醒，避免错过比赛。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section class="block">
+    <div class="wrap">
+      <div class="subscribe">
+        <h2>订阅章鱼直播体育在线直播赛程提醒</h2>
+        <p>填写邮箱，第一时间获取章鱼直播体育在线直播的重点赛事安排与开播提醒，让每一场热爱都不被错过。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅提醒</button>
+        </form>
+        <div class="sub-msg" id="subMsg" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="dot" aria-hidden="true">章</span>章鱼直播体育</div>
+        <p>章鱼直播体育在线直播，专注体育赛事在线观看与内容解读，为体育爱好者提供稳定、清晰的观赛体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#live">热门直播</a></li>
+          <li><a href="#schedule">赛程速览</a></li>
+          <li><a href="#news">赛事资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#live">足球在线直播</a></li>
+          <li><a href="#live">篮球在线直播</a></li>
+          <li><a href="#live">网球在线直播</a></li>
+          <li><a href="#live">电竞在线直播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 章鱼直播体育在线直播 · 内容仅供体育爱好者交流参考</span>
+      <span>页面更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backtop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"章鱼直播体育在线直播",
+  "alternateName":"章鱼直播体育",
+  "url":"https://www.zhangyusports.example/",
+  "description":"章鱼直播体育在线直播专注高清体育赛事在线观看，覆盖足球、篮球、网球、电竞等热门项目。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"章鱼直播体育在线直播"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* filter */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#liveGrid .card');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      noResult.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* search */
+  var searchInput = document.getElementById('searchInput');
+  searchInput.addEventListener('input', function(){
+    var q = this.value.trim().toLowerCase();
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var cat = (card.getAttribute('data-cat') || '').toLowerCase();
+      var ok = !q || title.indexOf(q) > -1 || cat.indexOf(q) > -1;
+      card.style.display = ok ? '' : 'none';
+    });
+    if(q){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+    }
+  });
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        span.textContent = base + 1;
+        btn.innerHTML = '♥ <span>' + (base + 1) + '</span> 已赞';
+        btn.classList.add('liked');
+      }else{
+        btn.innerHTML = '♡ <span>' + base + '</span> 点赞';
+        btn.classList.remove('liked');
+      }
+    });
+  });
+
+  /* copy / share */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-share') || '章鱼直播体育在线直播';
+      var done = function(){
+        btn.classList.add('copied');
+        btn.textContent = '已复制';
+        showToast('直播间信息已复制');
+        setTimeout(function(){
+          btn.classList.remove('copied');
+          btn.textContent = '复制直播间';
+        }, 2000);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ showToast('复制失败，请手动分享'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动分享'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = q.nextElementSibling;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* subscribe */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email)){
+      subMsg.textContent = '请输入正确的邮箱地址。';
+      return;
+    }
+    subMsg.textContent = '订阅成功，章鱼直播体育在线直播赛程提醒将发送至 ' + email;
+    subForm.reset();
+  });
+
+  /* back to top */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backtop.classList.add('show'); }
+    else{ backtop.classList.remove('show'); }
+  }, { passive:true });
+  backtop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
